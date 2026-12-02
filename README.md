@@ -3,7 +3,7 @@
 # Olá, me chamo Rafael Vieira 👋
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2D9CDB&center=true&vCenter=true&width=650&lines=Bacharelando+em+Sistemas+de+Informa%C3%A7%C3%A3o+-+UFBA;Backend+Developer+%7C+NestJS+%2B+TypeScript+%2B+Prisma+%2B+AWS;Pesquisador+no+AriesLab+%F0%9F%94%AC;Diretor+Comercial+na+TITAN+Empresa+J%C3%BAnior" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2D9CDB&center=true&vCenter=true&width=650&lines=Bacharelando+em+Sistemas+de+Informa%C3%A7%C3%A3o+-+UFBA;FullStack+Developer;Pesquisador+no+AriesLab+%F0%9F%94%AC;Diretor+Comercial+na+TITAN+Empresa+J%C3%BAnior" alt="Typing SVG" />
 </a>
 
 </div>
@@ -15,7 +15,7 @@ Sou estudante de Sistemas de Informação na UFBA, apaixonado por engenharia de 
 - 🎓 Bacharelando em Sistemas de Informação — UFBA
 - 🔬 Pesquisador no **AriesLab**, atuando no desenvolvimento do **AriesLinter**, uma ferramenta de análise estática em Java para detecção de *test smells*, com artigo publicado no **SBES 2025** e **CBSoft 2026**
 - 💼 Diretor Comercial (DCOM) na **TITAN**, empresa júnior, definindo KPIs e sistemas de acompanhamento para a diretoria
-- 💻 Construindo software e backend com **NestJS**, **Prisma**, **AWS** e muito mais.
+- 💻 Construindo software e backend com **NestJS**, **Next**, **AWS** e muito mais.
 - 🌱 Explorando cada vez mais o ecossistema **Linux** no dia a dia de desenvolvimento
 - ⚡ Nas horas vagas, treinando e jogando no computador
 
@@ -30,11 +30,14 @@ Sou estudante de Sistemas de Informação na UFBA, apaixonado por engenharia de 
 <a href="mailto:contato@rafaelvieira.dev">
   <img src="https://img.shields.io/badge/-EMAIL PROFISSIONAL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email profissional"/>
 </a>
-<a href="mailto:mouravieira44@gmail.com">
-  <img src="https://img.shields.io/badge/-EMAIL PESSOAL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email pessoal"/>
-</a>
 <a href="https://github.com/viRafael" target="_blank">
   <img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="https://portfolio.rafaelvieira.dev" target="_blank">
+  <img src="https://img.shields.io/badge/-PORTFÓLIO-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio"/>
+</a>
+<a href="https://www.rafaelvieira.dev/" target="_blank">
+  <img src="https://img.shields.io/badge/-CONTRATE_ME-00A86B?style=for-the-badge&logo=upwork&logoColor=white" alt="Site de freelancer"/>
 </a>
 </p>
 
@@ -46,6 +49,8 @@ Sou estudante de Sistemas de Informação na UFBA, apaixonado por engenharia de 
 <img src="https://img.shields.io/badge/NestJS-EA2845?style=for-the-badge&logo=nestjs&logoColor=white" />
 <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
 <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000" />
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
